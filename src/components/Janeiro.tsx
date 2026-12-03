@@ -20,12 +20,12 @@ export function Janeiro() {
       <div className="pauta-clara absolute inset-0" aria-hidden />
       <div className="recuo relative mx-auto grid max-w-[1500px] gap-12 py-20 md:grid-cols-12 md:gap-6 md:py-28">
         <div className="md:col-span-5">
-          <Titulo>Seu janeiro começa agora.</Titulo>
+          <Titulo>Dessa vez, sai do papel.</Titulo>
           <Ingles tom="escuro" className="mt-4 md:mt-6">
-            New year, new language.
+            New year, new language. For real.
           </Ingles>
           <p className="mt-6 max-w-[38ch] text-lg leading-relaxed text-off/80">
-            Garanta seu horário de janeiro ainda em dezembro e comece o ano já com as aulas no calendário.
+            Todo fim de ano o inglês entra na lista de promessas. Garanta seu horário de janeiro ainda em dezembro e comece o ano com as aulas no calendário.
           </p>
         </div>
 

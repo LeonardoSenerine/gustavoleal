@@ -35,24 +35,25 @@ function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" |
     return (
       <div>
         <h1>
-          <span className="sr-only">Janeiro começa falando inglês. Não deixa ficar na promessa.</span>
+          <span className="sr-only">Hora de cumprir a promessa. Aprender inglês em janeiro.</span>
           <span className={`display block ${tamanho}`} aria-hidden>
-            Janeiro começa
+            Hora de cumprir
             <br />
-            falando inglês.
+            a promessa.
           </span>
         </h1>
         <p className="hero-sobe mt-5 text-[clamp(1.75rem,4.6vw,3.9rem)] leading-[1] font-medium tracking-[-0.035em] lg:mt-7 lg:text-[min(2.6vw,3.3rem)]" aria-hidden>
-          Não deixa ficar na{" "}
+          Aprender inglês{" "}
           <Marca forma="risco" atraso={0.9} espessura="0.075em">
-            promessa.
-          </Marca>
+            um dia.
+          </Marca>{" "}
+          <span className="text-caneta-escura">Em janeiro.</span>
         </p>
         <p
           lang="en"
           className={`hero-sobe mt-4 text-lg font-medium lg:mt-5 lg:text-[min(1.5vw,1.6rem)] ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}
         >
-          Start the year speaking English.
+          This year, keep your resolution.
         </p>
       </div>
     );

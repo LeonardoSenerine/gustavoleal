@@ -7,7 +7,7 @@
 export const campanha = {
   // Primeiro dia em que ela NÃO aparece mais.
   fim: "2027-02-01",
-  mensagem: "Oi, Gustavo! Quero garantir meu horário de aulas pra janeiro.",
+  mensagem: "Oi, Gustavo! Quero cumprir a promessa de ano novo e garantir meu horário de aulas pra janeiro.",
 };
 
 function calcular() {
