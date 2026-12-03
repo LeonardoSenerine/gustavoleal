@@ -9,7 +9,7 @@ export const campanha = {
   prazo: "30 de dezembro",
   // Primeiro dia em que ela NÃO aparece mais (o dia seguinte ao prazo).
   fim: "2026-12-31",
-  mensagem: "Oi, Gustavo! Quero cumprir a promessa de ano novo e garantir meu horário de aulas pra janeiro.",
+  mensagem: "Oi, Gustavo! Vi seu vídeo e quero tirar o inglês do papel. Quero entrar nas turmas de janeiro.",
 };
 
 function calcular() {

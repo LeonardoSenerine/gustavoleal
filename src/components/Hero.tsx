@@ -15,7 +15,7 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         rel="noreferrer"
         className={`botao ${tom === "claro" ? "bg-preto text-off hover:bg-caneta" : "bg-off text-vinho hover:bg-caneta hover:text-off"}`}
       >
-        {campanhaAtiva ? "Garantir meu horário de janeiro" : "Agendar aula experimental grátis"} <span className="seta" aria-hidden>→</span>
+        {campanhaAtiva ? "Quero entrar na turma de janeiro" : "Agendar aula experimental grátis"} <span className="seta" aria-hidden>→</span>
       </a>
       {campanhaAtiva ? (
         <a href="#janeiro" className={`text-sm font-semibold underline decoration-caneta decoration-2 underline-offset-4 ${tom === "claro" ? "text-preto/70" : "text-off/80"}`}>
@@ -23,7 +23,7 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         </a>
       ) : null}
       {campanhaAtiva ? (
-        <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Garanta seu horário até {campanha.prazo}.</p>
+        <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Novas turmas pra janeiro. Garanta seu lugar até {campanha.prazo}.</p>
       ) : (
         <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial</span>
       )}
@@ -38,11 +38,11 @@ function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" |
     return (
       <div>
         <h1>
-          <span className="sr-only">Hora de cumprir a promessa. Aprender inglês em janeiro.</span>
+          <span className="sr-only">Esse ano, tira do papel. Aprender inglês em janeiro.</span>
           <span className={`display block ${tamanho}`} aria-hidden>
-            Hora de cumprir
+            Esse ano,
             <br />
-            a promessa.
+            tira do papel.
           </span>
         </h1>
         <p className="hero-sobe mt-5 text-[clamp(1.75rem,4.6vw,3.9rem)] leading-[1] font-medium tracking-[-0.035em] lg:mt-7 lg:text-[min(2.6vw,3.3rem)]" aria-hidden>
@@ -56,7 +56,7 @@ function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" |
           lang="en"
           className={`hero-sobe mt-4 text-lg font-medium lg:mt-5 lg:text-[min(1.5vw,1.6rem)] ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}
         >
-          This year, keep your resolution.
+          Why not do it differently in 2027?
         </p>
       </div>
     );
@@ -180,13 +180,13 @@ export function Hero() {
               <video
                 ref={video}
                 className="aspect-[9/16] w-full object-cover"
-                src="/media/apresentacao.mp4"
-                poster="/media/apresentacao.jpg"
+                src={campanhaAtiva ? "/media/campanha-janeiro.mp4" : "/media/apresentacao.mp4"}
+                poster={campanhaAtiva ? "/media/campanha-janeiro.jpg" : "/media/apresentacao.jpg"}
                 muted
                 loop
                 playsInline
                 preload="metadata"
-                aria-label="Gustavo Leal se apresentando e explicando como são as aulas"
+                aria-label={campanhaAtiva ? "Gustavo Leal convidando pras turmas de janeiro" : "Gustavo Leal se apresentando e explicando como são as aulas"}
               />
               {!comSom && (
                 <button type="button" onClick={ouvir} className="group absolute inset-0 flex items-end justify-center p-3" aria-label="Ouvir o vídeo com som">
