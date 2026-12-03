@@ -3,7 +3,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 import { linkPersonalizado, useInteresses } from "@/lib/interesses";
 import { foto } from "@/lib/foto";
 import { Marca } from "./Caneta";
-import { campanhaAtiva } from "@/lib/campanha";
+import { campanha, campanhaAtiva } from "@/lib/campanha";
 
 function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
   const interesses = useInteresses();
@@ -21,6 +21,9 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         <a href="#janeiro" className={`text-sm font-semibold underline decoration-caneta decoration-2 underline-offset-4 ${tom === "claro" ? "text-preto/70" : "text-off/80"}`}>
           Como funciona
         </a>
+      ) : null}
+      {campanhaAtiva ? (
+        <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Garanta seu horário até {campanha.prazo}.</p>
       ) : (
         <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial</span>
       )}

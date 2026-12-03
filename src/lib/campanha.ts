@@ -5,8 +5,10 @@
 //
 // Pra ver no endereço: ?campanha=1 força ligada, ?campanha=0 força desligada.
 export const campanha = {
-  // Primeiro dia em que ela NÃO aparece mais.
-  fim: "2027-02-01",
+  // Último dia pra garantir o horário de janeiro, como aparece no site.
+  prazo: "30 de dezembro",
+  // Primeiro dia em que ela NÃO aparece mais (o dia seguinte ao prazo).
+  fim: "2026-12-31",
   mensagem: "Oi, Gustavo! Quero cumprir a promessa de ano novo e garantir meu horário de aulas pra janeiro.",
 };
 

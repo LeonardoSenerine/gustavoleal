@@ -1,4 +1,4 @@
-import { campanhaAtiva } from "@/lib/campanha";
+import { campanha, campanhaAtiva } from "@/lib/campanha";
 import { linkPersonalizado, useInteresses } from "@/lib/interesses";
 import { Ingles, Titulo } from "./Secao";
 
@@ -25,7 +25,7 @@ export function Janeiro() {
             New year, new language. For real.
           </Ingles>
           <p className="mt-6 max-w-[38ch] text-lg leading-relaxed text-off/80">
-            Todo fim de ano o inglês entra na lista de promessas. Garanta seu horário de janeiro ainda em dezembro e comece o ano com as aulas no calendário.
+            Todo fim de ano o inglês entra na lista de promessas. Garanta seu horário de janeiro até {campanha.prazo} e comece o ano com as aulas no calendário.
           </p>
         </div>
 
@@ -46,6 +46,7 @@ export function Janeiro() {
             <a data-agendar href={linkPersonalizado(interesses)} target="_blank" rel="noreferrer" className="botao bg-caneta text-off hover:bg-off hover:text-preto">
               Garantir meu horário de janeiro <span className="seta" aria-hidden>→</span>
             </a>
+            <p className="w-full text-sm font-semibold text-caneta-clara">Prazo: até {campanha.prazo}.</p>
             <p className="text-sm text-off/70">Vai estudar com alguém? Em dupla, cada um paga menos.</p>
           </div>
         </div>
