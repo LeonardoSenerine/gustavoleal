@@ -7,6 +7,7 @@ import { Metodologia } from "./components/Metodologia";
 import { Alunos } from "./components/Alunos";
 import { Trajetoria } from "./components/Trajetoria";
 import { Planos } from "./components/Planos";
+import { Janeiro } from "./components/Janeiro";
 import { Perguntas } from "./components/Perguntas";
 import { Cta } from "./components/Cta";
 import { Rodape } from "./components/Rodape";
@@ -29,6 +30,7 @@ function App() {
         <Metodologia />
         {temDepoimentos && <Alunos />}
         <Trajetoria />
+        <Janeiro />
         <Planos />
         <Perguntas />
         <Cta />

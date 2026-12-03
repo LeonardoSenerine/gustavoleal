@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { temDepoimentos } from "@/lib/content";
+import { campanhaAtiva } from "@/lib/campanha";
 import { linkPersonalizado, useInteresses } from "@/lib/interesses";
 
 const links = [
+  ...(campanhaAtiva ? [{ href: "#janeiro", label: "Janeiro" }] : []),
   { href: "#apresentacao", label: "Quem é" },
   { href: "#metodo", label: "Método" },
   ...(temDepoimentos ? [{ href: "#alunos", label: "Alunos" }] : []),
@@ -72,6 +74,18 @@ export function Header({ interna = false }: Props) {
 
   return (
     <header data-header className="fixed inset-x-0 top-0 z-50 border-b border-preto/10 bg-off/85 backdrop-blur-md">
+      {/* Faixa da campanha de janeiro (lib/campanha.ts). */}
+      {campanhaAtiva && !interna && (
+        <a href="#janeiro" className="group block bg-vinho text-off">
+          <span className="recuo mx-auto flex h-9 max-w-[1500px] items-center justify-center gap-2 text-[0.85rem] font-semibold sm:text-sm">
+            Horários de janeiro abertos
+            <span className="hidden text-off/60 sm:inline">· garanta o seu agora</span>
+            <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden>
+              →
+            </span>
+          </span>
+        </a>
+      )}
       <div className="recuo mx-auto flex h-16 max-w-[1500px] items-center justify-between gap-4">
         <a href={interna ? "/" : "#topo"} className="flex items-baseline gap-3" aria-label="Gustavo Leal, início">
           <span className="display text-[1.65rem] leading-none">Gustavo Leal</span>

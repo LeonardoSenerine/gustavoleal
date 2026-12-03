@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
 import { experiencias, linkWhatsApp } from "./content";
+import { campanha, campanhaAtiva } from "./campanha";
 
 // O que o visitante marcou nos cartões do hero. Fica em memória enquanto a
 // página está aberta e personaliza os botões de WhatsApp do site todo.
@@ -34,7 +35,7 @@ export function listarInteresses(ids: string[]) {
 
 // Mensagem pronta do WhatsApp com o foco escolhido e, quando houver, o plano.
 export function linkPersonalizado(ids: string[], plano?: string) {
-  const partes = ["Oi, Gustavo! Quero agendar uma aula experimental grátis."];
+  const partes = [campanhaAtiva ? campanha.mensagem : "Oi, Gustavo! Quero agendar uma aula experimental grátis."];
   if (ids.length) partes.push(`Meu foco é inglês pra ${listarInteresses(ids)}.`);
   if (plano) partes.push(`Tenho interesse no plano de ${plano}.`);
   return linkWhatsApp(partes.join(" "));

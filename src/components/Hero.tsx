@@ -3,6 +3,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 import { linkPersonalizado, useInteresses } from "@/lib/interesses";
 import { foto } from "@/lib/foto";
 import { Marca } from "./Caneta";
+import { campanhaAtiva } from "@/lib/campanha";
 
 function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
   const interesses = useInteresses();
@@ -14,15 +15,47 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         rel="noreferrer"
         className={`botao ${tom === "claro" ? "bg-preto text-off hover:bg-caneta" : "bg-off text-vinho hover:bg-caneta hover:text-off"}`}
       >
-        Agendar aula experimental grátis <span className="seta" aria-hidden>→</span>
+        {campanhaAtiva ? "Garantir meu horário de janeiro" : "Agendar aula experimental grátis"} <span className="seta" aria-hidden>→</span>
       </a>
-      <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial</span>
+      {campanhaAtiva ? (
+        <a href="#janeiro" className={`text-sm font-semibold underline decoration-caneta decoration-2 underline-offset-4 ${tom === "claro" ? "text-preto/70" : "text-off/80"}`}>
+          Como funciona
+        </a>
+      ) : (
+        <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial</span>
+      )}
     </div>
   );
 }
 
 // A promessa do site: título, "decorar regra" riscado e a legenda em inglês.
 function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" | "escuro" }) {
+  // Campanha de janeiro (lib/campanha.ts): mesma composição, outra frase.
+  if (campanhaAtiva)
+    return (
+      <div>
+        <h1>
+          <span className="sr-only">Janeiro começa falando inglês. Não deixa ficar na promessa.</span>
+          <span className={`display block ${tamanho}`} aria-hidden>
+            Janeiro começa
+            <br />
+            falando inglês.
+          </span>
+        </h1>
+        <p className="hero-sobe mt-5 text-[clamp(1.75rem,4.6vw,3.9rem)] leading-[1] font-medium tracking-[-0.035em] lg:mt-7 lg:text-[min(2.6vw,3.3rem)]" aria-hidden>
+          Não deixa ficar na{" "}
+          <Marca forma="risco" atraso={0.9} espessura="0.075em">
+            promessa.
+          </Marca>
+        </p>
+        <p
+          lang="en"
+          className={`hero-sobe mt-4 text-lg font-medium lg:mt-5 lg:text-[min(1.5vw,1.6rem)] ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}
+        >
+          Start the year speaking English.
+        </p>
+      </div>
+    );
   return (
     <div>
       <h1>
@@ -113,7 +146,7 @@ export function Hero() {
     <section id="topo" ref={root} className="relative overflow-hidden bg-off text-preto">
       <div className="relative lg:grid lg:min-h-[100svh] lg:grid-cols-2">
         <div className="pauta absolute inset-0" aria-hidden />
-        <div className="recuo relative flex flex-col gap-9 pt-24 pb-12 md:pt-32 lg:justify-center lg:gap-14 lg:pt-24 lg:pb-16 lg:!pr-16">
+        <div className={`recuo relative flex flex-col gap-9 pb-12 ${campanhaAtiva ? "pt-32 md:pt-40" : "pt-24 md:pt-32"} lg:justify-center lg:gap-14 lg:pt-24 lg:pb-16 lg:!pr-16`}>
           <Promessa tamanho="text-[clamp(3.5rem,14.6vw,14.5rem)] lg:text-[min(calc(8.1vw-22px),9rem)]" />
           <Agendar />
         </div>
