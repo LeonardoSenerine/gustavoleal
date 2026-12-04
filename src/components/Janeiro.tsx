@@ -9,7 +9,7 @@ import { Ingles, Titulo } from "./Secao";
 const passos = [
   { titulo: "Me chama no WhatsApp", texto: "Conta seu objetivo e o que você curte. A mensagem já vai pronta." },
   { titulo: "Aula experimental grátis", texto: "Uma primeira conversa pra entender seu nível e mostrar como as aulas funcionam." },
-  { titulo: "Janeiro já começa", texto: "A gente fecha dia, horário e formato da sua turma, online ou presencial, e você entra no ano falando." },
+  { titulo: "Janeiro já começa", texto: "A gente fecha dia, horário e formato das suas aulas, online ou presencial, e você entra no ano falando." },
 ];
 
 // O vídeo de apresentação, parado na capa até a pessoa tocar.
@@ -80,7 +80,7 @@ export function Janeiro() {
         </div>
 
         <div className="flex flex-col gap-8 md:col-span-6 md:col-start-7 md:justify-center">
-          <p className="text-2xl leading-tight font-semibold tracking-[-0.02em] md:text-3xl">Novas turmas pra janeiro.</p>
+          <p className="text-2xl leading-tight font-semibold tracking-[-0.02em] md:text-3xl">Aulas abertas pra janeiro.</p>
           <ol className="border-t border-off/15">
             {passos.map((p, i) => (
               <li key={p.titulo} className="flex gap-5 border-b border-off/15 py-6">
@@ -95,7 +95,7 @@ export function Janeiro() {
 
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <a data-agendar href={linkPersonalizado(interesses)} target="_blank" rel="noreferrer" className="botao bg-caneta text-off hover:bg-off hover:text-preto">
-              Quero entrar na turma de janeiro <span className="seta" aria-hidden>→</span>
+              Quero começar as aulas em janeiro <span className="seta" aria-hidden>→</span>
             </a>
             <p className="w-full text-sm font-semibold text-caneta-clara">Prazo: até {campanha.prazo}.</p>
             <p className="text-sm text-off/70">Vai estudar com alguém? Em dupla, cada um paga menos.</p>

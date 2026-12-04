@@ -15,7 +15,7 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         rel="noreferrer"
         className={`botao ${tom === "claro" ? "bg-preto text-off hover:bg-caneta" : "bg-off text-vinho hover:bg-caneta hover:text-off"}`}
       >
-        {campanhaAtiva ? "Quero entrar na turma de janeiro" : "Agendar aula experimental grátis"} <span className="seta" aria-hidden>→</span>
+        {campanhaAtiva ? "Quero começar as aulas em janeiro" : "Agendar aula experimental grátis"} <span className="seta" aria-hidden>→</span>
       </a>
       {campanhaAtiva ? (
         <a href="#janeiro" className={`text-sm font-semibold underline decoration-caneta decoration-2 underline-offset-4 ${tom === "claro" ? "text-preto/70" : "text-off/80"}`}>
@@ -23,7 +23,7 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
         </a>
       ) : null}
       {campanhaAtiva ? (
-        <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Novas turmas pra janeiro. Garanta seu lugar até {campanha.prazo}.</p>
+        <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Aulas abertas pra janeiro. Garanta seu horário até {campanha.prazo}.</p>
       ) : (
         <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial</span>
       )}
@@ -186,7 +186,7 @@ export function Hero() {
                 loop
                 playsInline
                 preload="metadata"
-                aria-label={campanhaAtiva ? "Gustavo Leal convidando pras turmas de janeiro" : "Gustavo Leal se apresentando e explicando como são as aulas"}
+                aria-label={campanhaAtiva ? "Gustavo Leal convidando pras aulas de janeiro" : "Gustavo Leal se apresentando e explicando como são as aulas"}
               />
               {!comSom && (
                 <button type="button" onClick={ouvir} className="group absolute inset-0 flex items-end justify-center p-3" aria-label="Ouvir o vídeo com som">
