@@ -38,11 +38,11 @@ function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" |
     return (
       <div>
         <h1>
-          <span className="sr-only">Esse ano, tira do papel. Aprender inglês em janeiro.</span>
+          <span className="sr-only">Esse ano, tire do papel. Aprender inglês em janeiro.</span>
           <span className={`display block ${tamanho}`} aria-hidden>
             Esse ano,
             <br />
-            tira do papel.
+            tire do papel.
           </span>
         </h1>
         <p className="hero-sobe mt-5 text-[clamp(1.75rem,4.6vw,3.9rem)] leading-[1] font-medium tracking-[-0.035em] lg:mt-7 lg:text-[min(2.6vw,3.3rem)]" aria-hidden>
@@ -56,7 +56,7 @@ function Promessa({ tamanho, tom = "claro" }: { tamanho: string; tom?: "claro" |
           lang="en"
           className={`hero-sobe mt-4 text-lg font-medium lg:mt-5 lg:text-[min(1.5vw,1.6rem)] ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}
         >
-          Why not do it differently in 2027?
+          Do it differently in 2027.
         </p>
       </div>
     );

@@ -70,7 +70,7 @@ export function Janeiro() {
         <div className="md:col-span-5">
           <Titulo>Chega de curso cansativo.</Titulo>
           <Ingles tom="escuro" className="mt-4 md:mt-6">
-            Why not do it differently in 2027?
+            Do it differently in 2027.
           </Ingles>
           <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-off/80">
             Nada de ficar sempre nas mesmas regras gramaticais, fazendo exercício sem parar, com medo de errar. As aulas são planejadas pra sua personalidade e pros
