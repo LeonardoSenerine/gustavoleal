@@ -1,10 +1,9 @@
 // Todo o texto do site num lugar só. Itens marcados com PENDENTE ainda
 // dependem de material ou confirmação do Gustavo.
 
-// PENDENTE: @ do Instagram.
 export const contato = {
   whatsapp: "5511964113005",
-  instagram: "",
+  instagram: "teacher.gustavoleal",
 };
 
 export function linkWhatsApp(mensagem = "Oi, Gustavo! Quero agendar uma aula experimental grátis.") {
