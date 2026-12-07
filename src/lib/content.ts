@@ -187,6 +187,11 @@ export const perguntas = [
       "Vocês estudam juntos, na mesma aula, e cada um paga o valor por pessoa da tabela. É uma boa pra casais, amigos ou colegas de trabalho com objetivos parecidos.",
   },
   {
+    pergunta: "Tem aula em grupo?",
+    resposta:
+      "Tem. O valor varia conforme a quantidade de pessoas, então é combinado direto comigo pelo WhatsApp. É uma boa pra amigos, família ou equipes de trabalho.",
+  },
+  {
     pergunta: "Como são os valores?",
     resposta:
       "O valor é mensal e depende de quantas horas por semana você quer estudar: de 1 hora a 2 horas semanais. A tabela completa está logo acima, em Planos.",
