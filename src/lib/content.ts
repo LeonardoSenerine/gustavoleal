@@ -154,7 +154,7 @@ export const incluso = [
   "Aula 100% personalizada pra você",
   "Do jeito que você aprende melhor",
   "Com o que você curte: música, série, viagem",
-  "Online ou presencial em Itatiba",
+  "Online ou presencial (Itatiba e região)",
 ];
 
 // Só o que já foi confirmado: aula experimental grátis, online ou presencial,
@@ -169,7 +169,7 @@ export const perguntas = [
   },
   {
     pergunta: "As aulas são online ou presenciais?",
-    resposta: "Você escolhe. Dá pra fazer online, de onde estiver, ou presencial em Itatiba (SP). Local e horários a gente combina pelo WhatsApp.",
+    resposta: "Você escolhe. Online, de qualquer lugar do Brasil ou do mundo, ou presencial em Itatiba, Campinas, Jundiaí, Vinhedo e Valinhos. Local e horários a gente combina pelo WhatsApp.",
   },
   {
     pergunta: "Preciso ter algum nível de inglês pra começar?",

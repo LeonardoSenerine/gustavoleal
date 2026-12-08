@@ -44,7 +44,7 @@ export function Cta() {
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgb(61_9_18/0.45),transparent_60%)]" aria-hidden />
 
       <div className="recuo relative mx-auto flex min-h-[88svh] max-w-[1500px] flex-col justify-between gap-16 py-20 md:py-28">
-        <p className="text-off/65">Aula experimental grátis, online ou presencial em Itatiba</p>
+        <p className="text-off/65">Aula experimental grátis, online ou presencial em Itatiba e região</p>
 
         <div>
           <h2 className="display text-[clamp(4.2rem,17vw,16rem)]">

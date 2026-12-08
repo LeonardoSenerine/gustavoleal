@@ -25,7 +25,7 @@ function Agendar({ tom = "claro" }: { tom?: "claro" | "escuro" }) {
       {campanhaAtiva ? (
         <p className={`w-full text-sm font-semibold ${tom === "claro" ? "text-caneta-escura" : "text-rosa"}`}>Aulas abertas pra janeiro. Garanta seu horário até {campanha.prazo}.</p>
       ) : (
-        <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial em Itatiba</span>
+        <span className={`text-sm ${tom === "claro" ? "text-preto/55" : "text-off/70"}`}>Online ou presencial em Itatiba e região</span>
       )}
     </div>
   );
