@@ -9,7 +9,7 @@ import { Ingles, Titulo } from "./Secao";
 const passos = [
   { titulo: "Me chama no WhatsApp", texto: "Conta seu objetivo e o que você curte. A mensagem já vai pronta." },
   { titulo: "Aula experimental grátis", texto: "Uma primeira conversa pra entender seu nível e mostrar como as aulas funcionam." },
-  { titulo: "Janeiro já começa", texto: "A gente fecha dia, horário e formato das suas aulas, online ou presencial, e você entra no ano falando." },
+  { titulo: "Janeiro já começa", texto: "A gente fecha dia e horário das suas aulas online, e você entra no ano falando." },
 ];
 
 // O vídeo de apresentação, parado na capa até a pessoa tocar.

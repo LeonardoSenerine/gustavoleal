@@ -24,7 +24,7 @@ export function Rodape() {
             </div>
           )}
           <div className="flex flex-col gap-1.5 text-sm text-off/65 md:col-span-4 md:col-start-9 md:items-end">
-            <p>Professor de inglês · presencial em Itatiba, Campinas, Jundiaí, Vinhedo e Valinhos · online pra todo o mundo</p>
+            <p>Professor de inglês · aulas online pra todo o Brasil e o mundo</p>
             <a href="/privacidade/" className="underline-offset-4 transition-colors hover:text-off hover:underline">
               Privacidade e cookies
             </a>

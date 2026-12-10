@@ -154,10 +154,10 @@ export const incluso = [
   "Aula 100% personalizada pra você",
   "Do jeito que você aprende melhor",
   "Com o que você curte: música, série, viagem",
-  "Online ou presencial (Itatiba e região)",
+  "Online, de qualquer lugar do mundo",
 ];
 
-// Só o que já foi confirmado: aula experimental grátis, online ou presencial,
+// Só o que já foi confirmado: aula experimental grátis, aulas só online,
 // valores mensais da tabela e a metodologia dele.
 // PENDENTE: confirmar com o Gustavo regras de remarcação e forma de pagamento
 // antes de adicionar perguntas sobre isso.
@@ -168,8 +168,8 @@ export const perguntas = [
       "Sim. É uma primeira conversa pra entender seu nível, seus objetivos e o que você curte, e mostrar como as aulas funcionam na prática.",
   },
   {
-    pergunta: "As aulas são online ou presenciais?",
-    resposta: "Você escolhe. Online, de qualquer lugar do Brasil ou do mundo, ou presencial em Itatiba, Campinas, Jundiaí, Vinhedo e Valinhos. Local e horários a gente combina pelo WhatsApp.",
+    pergunta: "As aulas são online?",
+    resposta: "Sim, todas as aulas são online. Você estuda de qualquer lugar do Brasil ou do mundo, e os horários a gente combina pelo WhatsApp.",
   },
   {
     pergunta: "Preciso ter algum nível de inglês pra começar?",

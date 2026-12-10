@@ -88,7 +88,7 @@ function blocoTexto({ x0, coluna, yTopo, tom }) {
   const fraseIngles = "Learn English to live it, not to memorize it.";
   const tamIngles = Math.min(22, Math.floor((coluna / texto(fraseIngles, { tamanho: 100, wght: 500, espaco: -0.02 }).largura) * 100));
   const ingles = linha(fraseIngles, { tamanho: tamIngles, wght: 500, espaco: -0.02 }, x0, y3 + 46, vermelho);
-  const descricao = linha("Aulas de inglês personalizadas, online ou presencial.", { tamanho: 18, wght: 500 }, x0, y3 + 82, suave);
+  const descricao = linha("Aulas de inglês online e personalizadas.", { tamanho: 18, wght: 500 }, x0, y3 + 82, suave);
 
   // A Archivo do site não tem a seta, então ela vai desenhada.
   const botaoTexto = texto("Aula experimental grátis", { tamanho: 18, wght: 650 });
